@@ -72,6 +72,6 @@ computational neuroscience and customer analytics. Each folder is a standalone p
 - **MSc in Management, Technology and Entrepreneurship** (minor in Neuro-X), EPFL – ongoing
 - **BSc in Artificial Intelligence** (110/110 cum laude), University of Pavia – University of Milan – University of Milano-Bicocca
 
-Main interests: applied AI for medical applications and complex system modelling.
+Main interests: product management, data-driven decision making and customer analytics, and applied AI in healthcare and neuroscience.
 
 [LinkedIn](https://www.linkedin.com/in/lucrezia-bernini-52783234b/)
