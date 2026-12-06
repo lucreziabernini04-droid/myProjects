@@ -7,7 +7,7 @@ The system was designed as a lightweight, deployable prototype with a conversati
 interface aimed at improving citizen access to institutional content.
 
 ## Context
-Hackathon project – Lausanne, Switzerland  
+SwissAI Week Hackathon at EPFL – Lausanne, Switzerland (September 2025)
 Team-based development under time constraints (MVP-oriented)
 
 ## What We Built
